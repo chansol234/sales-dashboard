@@ -1,0 +1,36 @@
+# 가상환경 (각자 PC에서 새로 만들기 때문에 올리지 않음)
+.venv/
+venv/
+
+# 파이썬 실행 중 생기는 임시 파일
+__pycache__/
+*.pyc
+
+# 인증키·비밀 설정 (공개 저장소에 올리면 안 됨)
+.env
+.env.*
+*.pem
+.streamlit/secrets.toml
+secrets.toml
+
+# 임시 파일·백업·로그
+*.bak
+*.backup
+*.old
+*.orig
+*.swp
+*_backup.*
+*.tmp
+*.log
+*~
+~$*
+
+# Claude Code 설정과 작업 규칙 (내 PC에만 보관)
+.claude/
+CLAUDE.md
+
+# 편집기·운영체제 임시 파일
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
