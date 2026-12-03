@@ -3,7 +3,8 @@
 AI 개발환경의 이해 13주차 Streamlit 대시보드 실습 과제입니다.
 지역·카테고리·기간 조건을 바꾸며 매출 지표, 그래프, 상세 데이터를 확인합니다.
 
-- 공개 URL: 아직 배포 전
+- 공개 URL: https://chansol-sales-dashboard.streamlit.app/
+- GitHub 저장소: https://github.com/chansol234/sales-dashboard
 
 ## 데이터 출처
 
@@ -73,7 +74,11 @@ python -m venv .venv
 | 2026-12-03 | `check_empty.py` 직접 실행 | 통과 |
 | 2026-12-03 | 브라우저에서 0건 안내와 서울 재선택 복구 (작성자 확인) | 정상 |
 | 2026-12-03 | 개발 PC의 Claude Code hook 자동 실행 (`app.py` 임시 주석 추가·제거, 2회) | 통과 |
-| - | 공개 URL 접속 (로그인하지 않은 다른 기기) | 배포 전 |
+| 2026-12-03 | `pandas_practice.py` 자동 검산 7개 | 통과 |
+| 2026-12-03 | 엑셀 직접 검산 7개 (작성자 확인) | 일치 |
+| 2026-12-03 | Streamlit Community Cloud 공개 환경에서 대시보드 실행 (작성자 확인) | 정상 |
+| 2026-12-03 | 로그인하지 않은 다른 기기에서 공개 URL 접속 (작성자 확인) | 정상 |
+| 2026-12-03 | 공개 환경: 지역 전체 해제 시 0건 안내, 재선택 시 복구 (작성자 확인) | 정상 |
 
 ## Claude Code hook 실습
 
